@@ -1,0 +1,34 @@
+
+
+{
+    "longshot": {
+        "name": "Longshot Launcher",
+        "versions": {
+            "1.3.1": {
+                "windows-x64-setup": {
+                    "filename": "LongshotLauncher-v1.3.1-windows-x64-setup.exe",
+                    "sha256": "6867225951d74eb9a6720df63b3df392e3d3b5f23936d88b831ea38ce80c3dbb"
+                },
+                "windows-x64-portable": {
+                    "filename": "LongshotLauncher-v1.3.1-windows-x64-portable.zip",
+                    "sha256": "17ba16d58337fd36c5d9fa685e61b108d694e87e803f548174264ee14d908d72"
+                }
+            }
+        },
+        "source": "https://git.magicbean.dev/MagicBeanDev/LongshotLauncher/releases/tag/v1.3.1"
+    },
+    "zelda": {
+        "name": "The Legend of Zelda: Ocarina of Time",
+        "versions": {
+            "1.1.1": {
+                "nup": {
+                    "sha256": "85b08e81a2a08612f88de1063c8581fe088f7554303aa1ff207972d729b5916f",
+                    "md5": "82655de36490b85030c6440b4af2f7d1",
+                    "size": 25622267860
+                }
+            }
+        },
+        "source": "Community reference - locally verified",
+        "official": false
+    }
+}

@@ -1,0 +1,26 @@
+
+{
+    "malicious_files": [
+        {
+            "filename": "LongshotLauncher.zip",
+            "sha256": "dddc521c55c18db3c0dc567a28d0902a20ee3ae594a47960be8a862e73a9ae04",
+            "description": "Reported trojanized Longshot archive",
+            "source": "https://git.magicbean.dev/MagicBeanDev/LongshotLauncher/issues/342",
+            "reported_date": "2026-11-28"
+        },
+        {
+            "filename": "LongshotLauncher.exe",
+            "sha256": "17566fa9fa8409e0f51b7ab09c45901d026bc89e40d2bbE34c533e9b448ab1d0",
+            "description": "Reported trojanized Longshot executable",
+            "source": "https://git.magicbean.dev/MagicBeanDev/LongshotLauncher/issues/342",
+            "reported_date": "2026-11-28"
+        },
+        {
+            "filename": "LongshotLauncher.dll",
+            "sha256": "3a440e219f34d49723ab798abc36e98ff0d8cc680e285407013ad56a63773bc7",
+            "description": "Reported malicious Longshot DLL",
+            "source": "https://git.magicbean.dev/MagicBeanDev/LongshotLauncher/issues/342",
+            "reported_date": "2026-11-28"
+        }
+    ]
+}
